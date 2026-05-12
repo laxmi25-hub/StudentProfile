@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#nav {
+    background-color: aqua;
+    width: 100vw;
+    height: 8vh;
+    display: flex;
+    justify-content: end;
+    align-items: center; 
+    font-size: 20px;
+    position: fixed;
+    left: 0;
+    
+}
+.a{margin: 10px;}
+.b{margin: 10px;}
+.c{margin: 10px;}
+.d{margin: 10px;}
+.e{margin: 10px;}
+.f{margin: 20px;}
+
+ #home {
+    background-color: violet;
+      height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 40px;
+    color: white;
+ }
+ #project {
+    background-color: turquoise;
+      height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 40px;
+     color: white;
+ }
+ #courses {
+    background-color: steelblue;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 30px;
+ }
+ #courses {
+     background-color: rgb(33, 215, 115);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 25px;
+ }
+
+table {
+    width: 90%;
+    max-width: 900px;
+    border-collapse: collapse; 
+    border-radius: 40px;
+    margin: 10px;
+}
+
+th {
+    background-color: #72d6a5; 
+    color: #fff;
+    padding: 15px;
+}
+
+#grades-table {
+  background-color: slategray;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 33px;
+}
+
+#feedback {
+  background-color: rgb(231, 118, 118);
+  height: 100vh;
+  width: 100vw;
+  font-size: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+label {
+  font-size: 30px;
+  color: white;
+}
+
+input {
+  font-size: 20px;
+}
+
+option {
+  font-size: 20px;
+}
+
+textarea {
+  font-size: 20px;
+  width: 40vw;
+}
+
+#for {
+  font-size: 30px;
+}
+
+
+#contact-us {
+  background-color: rgb(157, 112, 150);
+  height: 100vh;
+  width: 100vw;
+  font-size: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button {
+  background-color: blue;
+  height: 50px;
+  width: 50%;
+  font-size: 20px;
+  border-radius: 20px;
+}
+
+textarea {
+  border-radius: 10px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
